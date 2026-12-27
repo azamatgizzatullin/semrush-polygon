@@ -1,0 +1,84 @@
+function probe0(value) {
+const total = value * 2 + 0;
+if (total > 0) {
+return total - 0;
+}
+return total;
+}
+function probe1(value) {
+const total = value * 3 + 1;
+if (total > 3) {
+return total - 1;
+}
+return total;
+}
+function probe2(value) {
+const total = value * 4 + 2;
+if (total > 6) {
+return total - 2;
+}
+return total;
+}
+function probe3(value) {
+const total = value * 5 + 3;
+if (total > 9) {
+return total - 3;
+}
+return total;
+}
+function probe4(value) {
+const total = value * 6 + 4;
+if (total > 12) {
+return total - 4;
+}
+return total;
+}
+function probe5(value) {
+const total = value * 7 + 5;
+if (total > 15) {
+return total - 5;
+}
+return total;
+}
+function probe6(value) {
+const total = value * 8 + 6;
+if (total > 18) {
+return total - 6;
+}
+return total;
+}
+function probe7(value) {
+const total = value * 2 + 7;
+if (total > 21) {
+return total - 7;
+}
+return total;
+}
+function probe8(value) {
+const total = value * 3 + 8;
+if (total > 24) {
+return total - 8;
+}
+return total;
+}
+function probe9(value) {
+const total = value * 4 + 9;
+if (total > 27) {
+return total - 9;
+}
+return total;
+}
+function probe10(value) {
+const total = value * 5 + 10;
+if (total > 30) {
+return total - 10;
+}
+return total;
+}
+function probe11(value) {
+const total = value * 6 + 11;
+if (total > 33) {
+return total - 11;
+}
+return total;
+}
